@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AHMED BASHA S | personal portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Ahmed Basha S, a third semester Computer Science and Engineering student at RYMEC, Ballari. It shows skills, the VTU semester 3 subjects with module topics, and a year-wise question paper section. Light and dark themes, built like a code editor and notebook.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--surface:#fff;--ink:#14213d;--muted:#55607a;--line:#dfe3ee;--accent:#3b4cca;--accent-ink:#fff;--hot:#e8890c;--term:#14213d;--term-ink:#e8ecf8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--surface:#161e33;--ink:#eef1fa;--muted:#9aa5c4;--line:#27314d;--accent:#8c9bff;--accent-ink:#0e1424;--hot:#ffb347;--term:#0a0f1c;--term-ink:#e8ecf8}}
+:root[data-theme="dark"]{--bg:#0e1424;--surface:#161e33;--ink:#eef1fa;--muted:#9aa5c4;--line:#27314d;--accent:#8c9bff;--accent-ink:#0e1424;--hot:#ffb347;--term:#0a0f1c;--term-ink:#e8ecf8}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:36px 36px;background-attachment:fixed}
+body::after{content:"";position:fixed;inset:0;background:var(--bg);opacity:.82;z-index:-1}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{font:800 20px "Bricolage Grotesque";text-decoration:none;color:var(--ink)}
+.links{display:flex;gap:18px;overflow-x:auto;font-size:15px}.links a{color:var(--muted);text-decoration:none;white-space:nowrap}.links a:hover{color:var(--accent)}
+#theme{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer;font:inherit;font-size:14px}
+section{padding:84px 0 20px}
+h2{font-size:clamp(30px,5vw,46px);margin-bottom:10px}
+.lead{color:var(--muted);max-width:60ch;margin:0 0 32px}
+.hero{padding-top:64px;display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+.hero .hello{display:flex;align-items:center;font:500 18px "IBM Plex Mono",monospace;color:var(--muted);margin:0 0 14px}
+.badge{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:800 19px "Bricolage Grotesque",sans-serif;margin-right:14px;box-shadow:3px 3px 0 var(--hot)}
+.hero h1{font-size:clamp(54px,11vw,112px);letter-spacing:-.04em;font-weight:800;line-height:.98}
+.hero h1 .a,.hero h1 .b{display:block}
+.hero h1 .b{position:relative;width:fit-content;padding-bottom:.14em}
+.hero h1 .b svg{position:absolute;left:0;bottom:0;width:100%;height:.2em;overflow:visible}
+.hero h1 .b path{stroke:var(--hot);stroke-width:6;fill:none;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.3s .5s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero h1 .b{color:var(--accent)}
+.hero p{max-width:50ch;color:var(--muted);font-size:19px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:500;text-decoration:none;border:2px solid var(--accent)}
+.btn.p{background:var(--accent);color:var(--accent-ink)}.btn.s{color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+.term{background:var(--term);color:var(--term-ink);border-radius:14px;box-shadow:8px 8px 0 var(--hot);font:14px/1.7 "IBM Plex Mono",monospace;overflow:hidden}
+.term .bar{display:flex;gap:7px;padding:11px 14px;background:rgba(255,255,255,.08);align-items:center}.term .bar i{width:11px;height:11px;border-radius:50%;background:#ff6b6b}.term .bar i:nth-child(2){background:#ffd166}.term .bar i:nth-child(3){background:#06d6a0}.term .bar b{margin-left:8px;font-weight:400;opacity:.6;font-size:12px}
+.term pre{margin:0;padding:18px;min-height:250px;white-space:pre-wrap}
+.k{color:#ff9f6b}.s2{color:#8be9a8}.c{color:#7f8bb3}.f{color:#8c9bff}
+.caret{display:inline-block;width:8px;height:16px;background:var(--hot);vertical-align:middle;animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{font-size:19px;margin-bottom:6px}.card p{margin:0;color:var(--muted);font-size:15.5px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px 36px}
+.sk{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.sk div{display:flex;justify-content:space-between;font-weight:500;margin-bottom:8px}.sk small{color:var(--muted);font-weight:400}
+.meter{height:8px;background:var(--line);border-radius:6px;overflow:hidden}.meter i{display:block;height:100%;background:var(--accent);border-radius:6px;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chips span{border:1px solid var(--line);background:var(--surface);padding:5px 13px;border-radius:99px;font-size:14.5px}
+.tl{border-left:3px solid var(--accent);padding-left:22px;margin-left:6px}.tl .card{margin-bottom:14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 20px;font-weight:500;display:flex;gap:14px;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";margin-left:auto;font-size:24px;color:var(--accent);transition:transform .25s}details[open] summary::after{transform:rotate(45deg)}
+.code{font:13px "IBM Plex Mono",monospace;background:var(--accent);color:var(--accent-ink);padding:3px 9px;border-radius:6px;white-space:nowrap}
+.mods{padding:0 20px 18px;display:grid;gap:8px;color:var(--muted);font-size:15.5px}.mods b{color:var(--ink)}
+.imp{margin:6px 20px 18px;padding:12px 14px;border-left:4px solid var(--hot);background:color-mix(in srgb,var(--hot) 12%,transparent);font-size:15px;border-radius:0 8px 8px 0}
+.years{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:16px}
+.years a{display:block;text-align:center;padding:14px 8px;background:var(--surface);border:1px solid var(--line);border-radius:10px;text-decoration:none;font-weight:500;color:var(--ink)}.years a:hover{border-color:var(--accent);color:var(--accent)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{font:inherit;font-size:14.5px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 14px;border-radius:99px;cursor:pointer}.tabs button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+footer{margin-top:80px;border-top:1px solid var(--line);padding:30px 0;color:var(--muted);text-align:center;font-size:15px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}nav .wrap{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:6px}.links{order:3;width:100%;padding-bottom:6px;gap:16px}html{scroll-padding-top:calc(110px + env(safe-area-inset-top,0px))}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.hero h1 .b path{stroke-dashoffset:0!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#top">ahmed basha s</a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#sem3">Semester 3</a><a href="#papers">Question papers</a><a href="#contact">Contact</a></div>
+<button id="theme" aria-label="Switch light or dark theme">Theme</button></div></nav>
+
+<main class="wrap" id="top">
+<header class="hero">
+<div>
+<p class="hello"><span class="badge" aria-hidden="true">AB</span>Hello, I am</p>
+<h1><span class="a">Ahmed</span> <span class="b">Basha S<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C 60 2, 120 18, 180 8 S 270 6, 296 10"/></svg></span></h1>
+<p>Third semester Computer Science and Engineering student at Rao Bahadur Y Mahabaleswarappa Engineering College. I enjoy turning problems into clean code and I am building a strong base in programming, data structures and web development.</p>
+<div class="btns"><a class="btn p" href="#sem3">See my semester 3 subjects</a><a class="btn s" href="#contact">Contact me</a></div>
+</div>
+<div class="term" aria-label="Code snippet introducing Ahmed"><div class="bar"><i></i><i></i><i></i><b>ahmed.py</b></div><pre id="type"></pre></div>
+</header>
+
+<section id="about"><h2>About me</h2>
+<p class="lead">I am a curious, disciplined learner who likes understanding how things work under the hood, from how an operating system schedules processes to how a web page reaches the screen.</p>
+<div class="facts">
+<div class="card"><h3>Who I am</h3><p>Ahmed Basha S, an engineering student who learns by building and practising every day.</p></div>
+<div class="card"><h3>What I study</h3><p>B.E. in Computer Science and Engineering, 3rd semester, under VTU.</p></div>
+<div class="card"><h3>What I enjoy</h3><p>Problem solving in C, C++, Java and Python, and designing simple, clean web pages.</p></div>
+<div class="card"><h3>How I work</h3><p>I break a problem into small steps, test early, and write code that others can read.</p></div>
+</div></section>
+
+<section id="skills"><h2>Skills</h2>
+<p class="lead">Languages and technologies I have learned and practise regularly.</p>
+<div class="skills" id="skillGrid"></div>
+<div class="chips" aria-label="More tools"><span>Git and GitHub</span><span>VS Code</span><span>Linux basics</span><span>Problem solving</span><span>Team work</span><span>Time management</span><span>Quick learner</span></div></section>
+
+<section id="education"><h2>Education</h2>
+<div class="tl"><div class="card"><h3>B.E. Computer Science and Engineering</h3><p>Rao Bahadur Y Mahabaleswarappa Engineering College, Ballari. Affiliated to Visvesvaraya Technological University (VTU), Belagavi. Currently in 3rd semester.</p></div></div></section>
+
+<section id="sem3"><h2>Semester 3 subjects</h2>
+<p class="lead">Subjects and important topics, module by module, as per the VTU CSE 2022 scheme. Tap a subject to open it.</p>
+<div id="subjects"></div></section>
+
+<section id="papers"><h2>Previous year question papers</h2>
+<p class="lead">Choose a subject, then tap a year. Each button opens a web search for that subject and year so you can find the paper. Years before 2022 follow older VTU schemes, so subject names and codes may differ.</p>
+<div class="tabs" id="ptabs"></div><div class="years" id="years"></div></section>
+
+<section id="contact"><h2>Contact</h2>
+<p class="lead">Open to internships, projects and learning opportunities.</p>
+<div class="facts">
+<div class="card"><h3>Name</h3><p>Ahmed Basha S</p></div>
+<div class="card"><h3>College</h3><p>RYMEC, Ballari, Karnataka</p></div>
+<div class="card"><h3>Email</h3><p>your-email@example.com</p></div>
+<div class="card"><h3>GitHub and LinkedIn</h3><p>github.com/your-username<br>linkedin.com/in/your-name</p></div>
+</div></section>
+</main>
+<footer>Designed and built by Ahmed Basha S. Thank you for visiting.</footer>
+
+<script>
+const skills=[["C",80,"Basics to pointers and structures"],["C++",72,"OOP and STL basics"],["Java",70,"OOP, collections, exceptions"],["Python",78,"Scripting and problem solving"],["HTML",90,"Semantic, accessible pages"],["CSS",82,"Flexbox, grid, responsive design"],["JavaScript",68,"DOM and ES6"],["SQL",70,"Queries, joins, keys"]];
+document.getElementById("skillGrid").innerHTML=skills.map(s=>`<div class="sk"><div>${s[0]}<small>${s[2]}</small></div><div class="meter" role="img" aria-label="${s[0]} ${s[1]} percent"><i data-w="${s[1]}"></i></div></div>`).join("");
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll("i[data-w]").forEach(i=>i.style.width=i.dataset.w+"%");o.unobserve(e.target)}}),{threshold:.2}).observe(document.getElementById("skillGrid"));
+
+const subs=[
+["BCS301","Mathematics for Computer Science",["Probability distributions: random variables, binomial, Poisson, normal","Joint probability distributions and Markov chains","Statistical inference: sampling, estimation, confidence intervals","Hypothesis testing: z-test, t-test, chi-square","Further inference: ANOVA and correlation"],"Practise numericals on distributions, hypothesis tests and Markov chains."],
+["BCS302","Digital Design and Computer Organization",["Boolean algebra, logic gates, K-maps, Quine-McCluskey","Combinational circuits: adders, multiplexers, decoders","Flip-flops, registers and counters","Machine instructions, addressing modes, assembly basics","I/O, interrupts, DMA, memory hierarchy, cache"],"K-map simplification and flip-flop design are asked almost every year."],
+["BCS303","Operating Systems",["Introduction, system calls, processes and process states","Threads and CPU scheduling: FCFS, SJF, Round Robin, priority","Synchronization: critical section, semaphores, deadlocks, Banker's algorithm","Memory management: paging, segmentation, virtual memory, page replacement","File systems, disk scheduling, protection"],"Scheduling and page replacement problems carry high marks."],
+["BCS304","Data Structures and Applications",["Arrays, stacks, recursion, infix to postfix","Queues and linked lists","Trees: binary trees, BST, traversals","Graphs: BFS, DFS and hashing","Sorting, searching and file structures"],"Be ready to write C programs for stack, queue, linked list and tree operations."],
+["BCSL305","Data Structures Laboratory",["Programs in C for stack, queue and circular queue","Singly, doubly and circular linked lists","Binary search tree, graph traversals","Hashing and sorting programs"],"Learn each program with a sample input and output for the viva."],
+["BCS306A","Object Oriented Programming with Java",["OOP concepts, Java basics, arrays, operators","Classes, objects, constructors, inheritance, super","Packages, interfaces, exception handling","Multithreading, enumerations, autoboxing","Strings, collections, and event handling basics"],"Inheritance, interfaces, exceptions and threads are the key areas."],
+["BSCK307","Social Connect and Responsibility",["Social service, community engagement and ethics","Activity based learning and reports"],"Completed through activities and a project report."],
+["BCS358x","Ability Enhancement Course",["Skill based course such as Python or Data Analytics with Python","Hands-on practice with small programs"],"Confirm the exact course code with your college timetable."]];
+document.getElementById("subjects").innerHTML=subs.map(s=>`<details><summary><span class="code">${s[0]}</span>${s[1]}</summary><div class="mods">${s[2].map((m,i)=>`<div><b>Module ${i+1}:</b> ${m}</div>`).join("")}</div><div class="imp"><b>Exam tip:</b> ${s[3]}</div></details>`).join("");
+
+const pt=document.getElementById("ptabs"),yr=document.getElementById("years");let cur=0;
+function draw(){pt.innerHTML=subs.slice(0,6).map((s,i)=>`<button aria-pressed="${i==cur}" data-i="${i}">${s[1].replace("Data Structures Laboratory","DS Lab")}</button>`).join("");
+const s=subs[cur];yr.innerHTML=Array.from({length:10},(_,i)=>2026-i).map(y=>`<a href="https://www.google.com/search?q=${encodeURIComponent("VTU "+s[1]+" "+s[0]+" question paper "+y)}" target="_blank" rel="noopener">${y}</a>`).join("")}
+draw();pt.onclick=e=>{const b=e.target.closest("button");if(b){cur=+b.dataset.i;draw()}};
+
+const txt=`<span class="c"># about_me.py</span>\n<span class="k">class</span> <span class="f">Developer</span>:\n    name = <span class="s2">"Ahmed Basha S"</span>\n    college = <span class="s2">"RYMEC, Ballari"</span>\n    branch = <span class="s2">"CSE, 3rd Semester"</span>\n    languages = [<span class="s2">"C"</span>, <span class="s2">"C++"</span>, <span class="s2">"Java"</span>,\n                 <span class="s2">"Python"</span>, <span class="s2">"SQL"</span>, <span class="s2">"JS"</span>]\n\n    <span class="k">def</span> <span class="f">goal</span>(self):\n        <span class="k">return</span> <span class="s2">"Build useful software"</span>`;
+const el=document.getElementById("type");
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){el.innerHTML=txt}else{let i=0;(function t(){if(txt[i]==="<"){i=txt.indexOf(">",i)+1;return t()}i++;el.innerHTML=txt.slice(0,i)+'<span class="caret"></span>';if(i<txt.length)setTimeout(t,22)})()}
+
+const tb=document.getElementById("theme"),r=document.documentElement;
+tb.onclick=()=>{const dark=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=dark?"light":"dark"};
+</script>
+</body>
+</html>
